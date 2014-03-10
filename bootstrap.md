@@ -46,8 +46,7 @@ point you can choose to delete it.
 
 **Links are below.**
 
-Dropbox Mirror - "https://www.dropbox.com/s/tbo0atlqaoojd7w/bootstrap.dat bootstrap.dat
-Dropbox Mirror - "https://www.dropbox.com/s/uhof8ocyvtwofbq/bootstrap.dat.xz bootstrap.dat.xz
-
-GoogleD Mirror -  "https://docs.google.com/uc?id=0B69j4ujTdGRvRUZEOHNtNGp0XzA bootstrap.dat
-GoogleD Mirror -  "https://docs.google.com/uc?id=0B69j4ujTdGRvT2NvVTlHemRqZFE bootstrap.dat.xz
+1. [Google Drive Mirror - bootstrap.dat](https://docs.google.com/uc?id=0B69j4ujTdGRvRUZEOHNtNGp0XzA)
+2. [Google Drive Mirror - bootstrap.dat.xz](https://docs.google.com/uc?id=0B69j4ujTdGRvT2NvVTlHemRqZFE)
+3. [Dropbox Mirror - bootstrap.dat](https://www.dropbox.com/s/tbo0atlqaoojd7w/bootstrap.dat bootstrap.dat)
+4. [Dropbox Mirror - bootstrap.dat.xz](https://www.dropbox.com/s/uhof8ocyvtwofbq/bootstrap.dat.xz)
