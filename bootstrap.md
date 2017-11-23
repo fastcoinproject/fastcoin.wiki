@@ -50,3 +50,4 @@ point you can choose to delete it.
 2. [Google Drive Mirror - bootstrap.dat.xz](https://docs.google.com/uc?id=0B69j4ujTdGRvT2NvVTlHemRqZFE)
 3. [Dropbox Mirror - bootstrap.dat](https://www.dropbox.com/s/tbo0atlqaoojd7w/bootstrap.dat bootstrap.dat)
 4. [Dropbox Mirror - bootstrap.dat.xz](https://www.dropbox.com/s/uhof8ocyvtwofbq/bootstrap.dat.xz)
+5. [Google Drive Mirror - 10.2.2 Blocks 10-29-17.zip](https://drive.google.com/drive/folders/0B_wr62ugl5IaY3ZybkFadEJiR3M)
