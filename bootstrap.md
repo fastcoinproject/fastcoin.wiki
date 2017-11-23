@@ -36,7 +36,7 @@ Fastcoin's data directory should be located in ~/Library/Application Support/Fas
 7Zip is a free utility that can decompress .xz files, so does the latest version of WinRAR.
 
 **Manual Zip File for all OS's**
-You can also manually download a master bootstrap file listed as option #5 at the bottom of this page.  This file is periodically updated and will work with 8.7.2 and 10.2.2 wallets.
+You can also manually download a master bootstrap file listed as option #5 at the bottom of this page.  This file is periodically updated and will work with 8.7.2 and 10.2.2 wallets.  PDF documents with instructions are included in the same directory for both Windows and Mac users.
 
 Click on Start then Run (or press WinKey+R) and type: explorer %APPDATA%\Fastcoin Fastcoin's data directory will open. "AppData" and "Application Data" are hidden by default in
 Windows.
